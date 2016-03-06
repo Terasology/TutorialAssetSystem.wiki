@@ -5,11 +5,11 @@ Let's add a simple block first:
 
 To understand which file defines which aspect of a block and where to put all these files please have a look at the [[Block Definition|Block Definition]] page.
 
-### Let's define our block
-1. The block will be named ```information```. We start with the texture first.
-    Place the ```information.png``` inside the ```blockTiles``` folder.
+Using this information, the definition of our new block is straightforward:
 
-    [[images/information.png]]
+1. The block will be named ```information```, as said before: use the same name for all files.  
+    For the texture, place the ```information.png``` inside the ```blockTiles``` folder:  
+    ```information.png```: [[images/information.png]]. Feel free to experiment with any other image you like.
 
 2. Now we define the actual block in a new file ```blocks/information.block``` with the following content:
     ```
@@ -24,9 +24,11 @@ To understand which file defines which aspect of a block and where to put all th
 We omit the shape and prefab part here, so we are ready to test our block ingame.
 Launch the game, create a new game and don't forget to enable the module before starting :)
 
-Ingame open the console and execute the ```giveBlock information``` command.
+Once ingame, open the console and execute the ```giveBlock information``` command.
 If other information blocks are present, the full command for exact this block is ```giveBlock TutorialAssets:Information```
 
 If everything works as expected, the block is ready to be used ingame.
 
 [[images/screen1.png]]
+
+If you want a tool for this block, you may continue with the next step: [[Add New Item|Add New Item]]
