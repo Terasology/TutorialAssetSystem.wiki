@@ -1,8 +1,13 @@
-Small tutorial about asset usage.
-Prerequisites: You should have your workspace ready with Terasology in Eclipse oder IntelliJ and be ready to launch gradle commands on the project.
-This tutorial will be written from an eclipse perspective but should be easy to follow with IntelliJ though.
+This is a small tutorial about basic usage of assets.
 
-# Setup the module
+Prerequisites: You should have your workspace ready with Terasology in Eclipse oder IntelliJ and be ready to launch gradle commands on the project. See the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) for a full guide.
+This tutorial will be written from an Eclipse perspective but should be easy to follow with IntelliJ though.
+
+Every step from the tutorial is reflected in the module hosted in this repository.
+You should be able to fetch the entire module via ```gradlew fetchModuleTutorialAssetSystem```.
+It is not required to follow the tutorial but can be used to get a quick overview.
+
+### Setup the module
 [[See Setup|Setup]]
 
 # Add a new block to the game
