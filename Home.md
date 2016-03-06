@@ -9,12 +9,20 @@ It is not required to follow the tutorial but can be used to get a quick overvie
 
 ## Setup the module
 Create a module and add it to your workspace.
+
 [[Setup|Setup]]
 
 ## Add a new block to the game
 Define a simple block and place it ingame.
+
 [[Add New Block|Add New Block]]
 
 ## Add a new item to the game
 Create a tool to break the new block in a faster way.
+
 [[Add New Item|Add New Item]]
+
+
+
+***
+Anything wrong, outdated or missing? Feel free to open a new [issue](https://github.com/Terasology/TutorialAssetSystem/issues/new) or contribute to the tutorial yourself :)
