@@ -1,25 +1,9 @@
-TODO: Separate page in multiple pages.
-
 Small tutorial about asset usage.
 Prerequisites: You should have your workspace ready with Terasology in Eclipse oder IntelliJ and be ready to launch gradle commands on the project.
 This tutorial will be written from an eclipse perspective but should be easy to follow with IntelliJ though.
 
 # Setup the module
-Lets create a new module to get started. For your own experiments you can select a different name.
-Launch the following command on the Terasology project:
-```
-gradlew createModuleTutorialAssets
-```
-This will create a new module ```TutorialAssets``` in the ```Terasology/modules``` directory.
-For Eclipse now run
-```
-gradlew eclipse
-```
-to generate the required project files.
-
-Now from the eclipse workspace, select ```File -> Import -> Existing Projects into Workspace```. Select the Terasology directory as root directory and make sure the checkbox ```Search for nested projects``` is checked (good practice to import multiple modules anyway). Select the created module and import it.
-The module should appear as new project in the workspace.
-
+[[See Setup|Setup]]
 
 # Add a new block to the game
 Let's add a simple block first:
