@@ -1,0 +1,13 @@
+Block data can be defined on four locations, all inside the ```assets``` folder:
+
+1. ```blocks``` contains the block definitions. All files in this folder should have a ```.block``` extension.
+
+    Block definitions are limited to a number of properties. See [https://github.com/MovingBlocks/Terasology/wiki/Block-architecture](https://github.com/MovingBlocks/Terasology/wiki/Block-architecture) for a complete list.
+
+2. ```blockTiles``` contains the block tile textures. This should be ```.png``` files with a size of 16x16.
+
+3. ```shapes``` contains special shapes for blocks with a unique model. Files in this foulder should have a ```.shape``` extension. See [https://github.com/MovingBlocks/Terasology/wiki/Shape-Architecture](https://github.com/MovingBlocks/Terasology/wiki/Shape-Architecture) for a full reference on how to generate this files from blender.
+
+4. ```prefabs``` contains additional definitions for a block. Files in this folder should have a ```.prefab``` extension. Everything which can not be defined in the ```.block```-file should be defined here. In most of the cases, this will be Components and their initial values. Thank about a spike component, which defines how many damage you will take if you touch a cactus block.
+
+By naming conventions, all files for one block must have the same name. So for our cactus block, we would define ```blocks/cactus.block```, ```blockTiles/cactus.png```, ```shapes/catus.shape```, ```prefabs/cactus.prefab```
