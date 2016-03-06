@@ -13,5 +13,5 @@ to generate the required project files.
 Now from the eclipse workspace, select ```File -> Import -> Existing Projects into Workspace```. Select the Terasology directory as root directory and make sure the checkbox ```Search for nested projects``` is checked (good practice to import multiple modules anyway). Select the created module and import it.
 The module should appear as new project in the workspace.
 
-Creating a new module will also create a new git repository inside the module folder. Eclipse will not find the repository if you import the project as described.
-In case you need the Eclipse git support (e.g. to make your commits)  you can switch to the git perspective, add the modules folder as new git repository and import the project from this repository afterwards.
+Creating a new module will also create a new git repository inside the module folder. Eclipse will not find the repository if you import the project as described above.
+In case you need the Eclipse git support (e.g. to make your commits)  you can switch to the git perspective, add the folder ```modules/TutorialAssetSystem``` as new git repository and import the project from this repository afterwards.
