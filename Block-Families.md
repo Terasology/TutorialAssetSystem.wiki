@@ -2,4 +2,5 @@ A block family is a group of multiple instances of one block. The main purpose o
 
 A block family for a block is defined in the ```.block``` file via the ```rotation``` section(see [[Block Definition|Block Definition]]).
 
-When a family is generated from a block, it will create multiple instances for the block, all referenced by different BlockUri. You may want to have a look at the documentation of [org.terasology.world.block.BlockUri](https://github.com/MovingBlocks/Terasology/blob/develop/engine/src/main/java/org/terasology/world/block/BlockUri.java).
+When a family is generated from a block, it will create multiple instances for the block, all referenced by different ```BlockUri```.  
+You may want to have a look at the documentation of [org.terasology.world.block.BlockUri](https://github.com/MovingBlocks/Terasology/blob/develop/engine/src/main/java/org/terasology/world/block/BlockUri.java).
