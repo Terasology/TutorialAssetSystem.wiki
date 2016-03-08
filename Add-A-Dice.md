@@ -65,9 +65,13 @@ In case you want some additional information about how to implement your own blo
 4. As said, we need a prefab for the dice. Define ```assets/prefabs/dice.prefab``` like:
     ```
     {
-        "RotateBlockOnActivate" : {}
+        "RotateBlockOnActivate" : {},
+        "PlaySoundAction": {
+            "sounds": "rollDice"
+        }
     }
     ```
+    The ```PlaySoundActionComponent``` is defined in the engine and plays a sound on activation. Just drop the [rollDice.ogg](https://raw.githubusercontent.com/Terasology/TutorialAssetSystem/master/assets/sounds/rollDice.ogg) to ```assets/sounds/rollDice.ogg``` and be fine.   
     The ```RotateBlockOnActivateComponent``` does not exist yet. We can define it like this:
     ```java
     package org.terasology.tutorial.assetsystem.components;
