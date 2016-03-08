@@ -4,21 +4,13 @@ We now have our information block, now let's add a tool for this block:
 * It should help us to get our information really fast ;)
 Ok, we have a new block, let's add a tool to work with the block.
 Items are defined as prefabs and are commonly based on the ```engine:iconItem``` or a subtype of it.
-In case of programming, this is like an extension. You may want to have a look at the engine prefabs ```iconItem.prefab``` and ```itemBase.prefab``` to see what is defined by default.
+In terms of programming, this is like an extension. You may want to have a look at the engine prefabs ```iconItem.prefab``` and ```itemBase.prefab``` to see what is defined by default.
 
-## Short info about a texture atlas
-A texture atlas is a larger texture, which is split by a given grid in smaller icons.
-As the name says, textures are defined at ```assets/textures``` with the ```.png``` extension and an atlas is defined at ```assets/atlas``` as textfile with ```.atlas``` extension.
-
-## Short info about damage types
-Items can do different kinds of damage. Imagine a hammer doing blunt damage which is great for smashing rocks while a scissor does sharp damage to get your tiny flowers in good shape.
-
-Damage types are defined as prefabs, some of them are predefind in the engine at ```assets/prefabs/damageTypes```
-Most interesting for us is the ```materialDamageMultiplier``` from ```BlockDamageModifierComponent``` which increases the items block damage for a given material.
+The icon for a tool is defined at a [[Texture Atlas|Texture Atlas]].
+For the additional damage, we need a special [[Damage Type|Damage Types]].
 
 
-## Let's add our icon
-We need only one icon for our glasses, there are 3 spaces left in the atlas texture for your own experiments:
+We need only one icon for our glasses. There are three spaces left on the atlas texture for your own experiments (32x32 texture and one 16x16 icon on the top left):
 
 [[images/tutorialTools.png]]
 
