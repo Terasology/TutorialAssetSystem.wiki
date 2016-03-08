@@ -7,6 +7,15 @@ Every step from the tutorial is reflected in the module hosted in this repositor
 You should be able to fetch the entire module via ```gradlew fetchModuleTutorialAssetSystem```.
 It is not required to follow the tutorial but can be used to get a quick overview.
 
+There are some pages with short documentation for different topics.
+They are referenced from the tutorial pages but in case you need one of them right now:
+* [[Block Definition|Block Definition]]
+* [[Damage Types|Damage Types]]
+* [[Texture Atlas|Texture Atlas]]
+* [[Block Families|Block Families]]
+
+Apart from that feel free to get started:
+
 ## Setup the module
 Create a module and add it to your workspace.
 
@@ -22,6 +31,10 @@ Create a tool to break the new block in a faster way.
 
 [[Add New Item|Add New Item]]
 
+## Make a block activateable and create your own block family
+Create a dice block which rotates on activation
+
+[[Add A Dice|Add A Dice]]
 
 
 ***
