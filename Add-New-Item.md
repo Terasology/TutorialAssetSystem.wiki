@@ -41,7 +41,7 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
 
 3. Now bring it all together and define the prefab for the item:
 
-    Create a new file at ```assets/prefabs/theGlasses.prefab" with the following content:
+    Create a new file at `assets/prefabs/theGlasses.prefab` with the following content:
     ```
     {
         "parent" : "engine:iconItem",
@@ -56,8 +56,8 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
     ```
     - parent is the parent prefab. The ```engine:iconItem``` defines most of the stuff required for a default item.
     - DisplayName should be self explanatory
-    - The icon defines the icon from our atlas. The path reads as: Search in the ```TutorialAssets``` module for an atlas named ```tutorialTools``` and use the icon with the name ```theGlasses".
-    - The damageType is a damagetype, we will define now in a new file at ```assets/prefabs/damageTypes/glassesDamage.prefab``` with the following content:
+    - The icon defines the icon from our atlas. The path reads as: Search in the ```TutorialAssets``` module for an atlas named ```tutorialTools``` and use the icon with the name `theGlasses`.
+    - The damageType refers to the _damageTypes_ prefabs. We will define now in a new file at ```assets/prefabs/damageTypes/glassesDamage.prefab``` with the following content:
     ```
     {
         "parent" : "engine:physicalDamage",
@@ -66,6 +66,15 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
         }
     }
     ```
+    _Remember the block category we used in the [Add New Block](https://github.com/Terasology/TutorialAssetSystem/wiki/Add-New-Block)?_
+    ```
+    {
+        "displayName": "Information",
+        "categories" : ["information"],
+        "hardness": 42    
+    }
+    ```
+    _The `materialDamageMultiplier` refers to the `categories` values. Multiple entries can be added to both fields using a comma-separated list (image something like a chest which is a wooden item but may also be some kind of furnitue)._
     - We used the physicalDamage from the engine as default, as it is the common one for tools.
     - The damage modifier refers to the material category from our block definition. Our glasses should do 21 times the damage of a pickaxe on our information block.
 
