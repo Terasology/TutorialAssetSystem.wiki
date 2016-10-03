@@ -36,6 +36,9 @@ Create a dice block which rotates on activation
 
 [[Add A Dice|Add A Dice]]
 
+## Related
+
+If you are curious about asset formats and such themselves check out the [Gestalt Asset quick start](https://github.com/MovingBlocks/gestalt/wiki/Gestalt%20Asset%20Core%20Quick%20Start)
 
 ***
 Anything wrong, outdated or missing? Feel free to open a new [issue](https://github.com/Terasology/TutorialAssetSystem/issues/new) or contribute to the tutorial yourself :)
