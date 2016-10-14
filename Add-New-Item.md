@@ -21,7 +21,7 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
     Create a new file for the atlas at ```assets/atlas/tutorialTools.atlas``` with the following content:
     ```
     {
-        "texture" : "TutorialAssets:tutorialTools",
+        "texture" : "TutorialAssetSystem:tutorialTools",
         "textureSize" : [32, 32],
         "grid" : {
             "tileSize" : [16, 16],
