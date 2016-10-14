@@ -49,14 +49,14 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
             "name" : "The Glasses"
         },
         "Item" : {
-            "icon" : "TutorialAssets:tutorialTools#theGlasses",
-            "damageType" : "TutorialAssets:glassesDamage"
+            "icon" : "TutorialAssetSystem:tutorialTools#theGlasses",
+            "damageType" : "TutorialAssetSystem:glassesDamage"
         }
     }
     ```
     - parent is the parent prefab. The ```engine:iconItem``` defines most of the stuff required for a default item.
     - DisplayName should be self explanatory
-    - The icon defines the icon from our atlas. The path reads as: Search in the ```TutorialAssets``` module for an atlas named ```tutorialTools``` and use the icon with the name `theGlasses`.
+    - The icon defines the icon from our atlas. The path reads as: Search in the ```TutorialAssetSystem``` module for an atlas named ```tutorialTools``` and use the icon with the name `theGlasses`.
     - The damageType refers to the _damageTypes_ prefabs. We will define now in a new file at ```assets/prefabs/damageTypes/glassesDamage.prefab``` with the following content:
     ```
     {
