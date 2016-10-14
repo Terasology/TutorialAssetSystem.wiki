@@ -1,6 +1,6 @@
 This is a small tutorial about basic usage of assets.
 
-Prerequisites: You should have your workspace ready with Terasology in Eclipse oder IntelliJ and be ready to launch gradle commands on the project. See the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) for a full guide.
+Prerequisites: You should have your workspace ready with Terasology in Eclipse or IntelliJ and be ready to launch gradle commands on the project. See the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) for a full guide.
 This tutorial will be written from an Eclipse perspective but should be easy to follow with IntelliJ though.
 
 Every step from the tutorial is reflected in the module hosted in this repository.
