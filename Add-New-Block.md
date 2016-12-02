@@ -24,8 +24,8 @@ Using this information, the definition of our new block is straightforward:
 We omit the shape and prefab part here, so we are ready to test our block ingame.
 Launch the game, create a new game and don't forget to enable the module before starting :)
 
-Once ingame, open the console and execute the ```bulkGiveBlock information``` command.
-If other information blocks are present, the full command for exact this block is ```giveBlock TutorialAssetSystem:Information```
+Once ingame, open the console and execute the ```give information``` command.
+If other information blocks are present, the full command for exact this block is ```give TutorialAssetSystem:Information```
 
 If everything works as expected, the block is ready to be used ingame.
 
