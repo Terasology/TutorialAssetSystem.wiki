@@ -78,6 +78,6 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
     - We used the physicalDamage from the engine as default, as it is the common one for tools.
     - The damage modifier refers to the material category from our block definition. Our glasses should do 21 times the damage of a pickaxe on our information block.
 
-You can now give yourself your glasses ingame using ```giveItem theGlasses```. If you placed the information block using the steps from above, you should be able to smash it super fast with your brand new glasses ;)
+You can now give yourself your glasses ingame using ```give theGlasses```. If you placed the information block using the steps from above, you should be able to smash it super fast with your brand new glasses ;)
 
 [[images/screen2.png]]
