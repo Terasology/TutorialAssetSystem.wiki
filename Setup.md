@@ -13,7 +13,7 @@ to generate the required project files.
 Now from the eclipse workspace, select ```File -> Import -> Existing Projects into Workspace```. Select the Terasology directory as root directory and make sure the checkbox ```Search for nested projects``` is checked (good practice to import multiple modules anyway). Select the created module and import it.
 The module should appear as new project in the workspace.
 
-For IntelliJ IDEA now run
+For IntelliJ IDEA run
 ```
 gradlew idea
 ```
