@@ -10,6 +10,7 @@ It is not required to follow the tutorial but can be used to get a quick overvie
 There are some pages with short documentation for different topics.
 They are referenced from the tutorial pages but in case you need one of them right now:
 * [[Block Definition|Block Definition]]
+* [[Deltas and Overrides|Deltas and Overrides]]
 * [[Damage Types|Damage Types]]
 * [[Texture Atlas|Texture Atlas]]
 * [[Block Families|Block Families]]
