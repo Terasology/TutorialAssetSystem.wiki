@@ -38,7 +38,8 @@ In this case, pompon is not used by a bone and must be deleted:
 
 Some other common errors are- **armature not attached**, **no UV Layer**, **extra vertex groups** etc. More discussion can be found on the [forum thread](http://forum.terasology.org/threads/blender-to-md5-howto.1020/).
 
-### Once all this is done, goto File->Export->md5 export. You'd find an option here at the bottom left to scale the creature. Scale the creature according to how you want it to appear in the Terasology world (In Terasology- 1 unit = 1 meter). 
+### Scale and Export
+Once all this is done, goto File->Export->md5 export. You'd find an option here at the bottom left to scale the creature. Scale the creature according to how you want it to appear in the Terasology world (In Terasology- 1 unit = 1 meter). 
 
 ![scale](http://blobisme.free.fr/blendert2md5/06.png)
 
@@ -47,9 +48,9 @@ Click on "MD5 Export". If this happened successfully and resulted in a .md5mesh 
 ## Add to Game
 Addition to the game is fairly straightforward once you have the two md5 files.
 
-### **Run from source:** If you aren't running from source yet, follow the [Dev-Setup guide](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) to fork and run from source.
-### **Get the WildAnimals module:** Open terminal/cmd and do a `./gradlew fetchModule WildAnimals`/`gradlew fetchModule WildAnimals` from the working directory. This would clone the WildAnimals repo in your /modules/ directory. Do a `./gradlew idea` to update your ipr file if you're using IntelliJ.
-### **Duplcate deer files:** For this exaple let us assume you're trying to import a bird. 
+**Run from source:** If you aren't running from source yet, follow the [Dev-Setup guide](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) to fork and run from source.
+**Get the WildAnimals module:** Open terminal/cmd and do a `./gradlew fetchModule WildAnimals`/`gradlew fetchModule WildAnimals` from the working directory. This would clone the WildAnimals repo in your /modules/ directory. Do a `./gradlew idea` to update your ipr file if you're using IntelliJ.
+**Duplcate deer files:** For this exaple let us assume you're trying to import a bird. 
   1. Goto `/modules/WildAnimals/assets/animations` and paste the generated `bird.md5anim` file.
   2. Goto `/modules/WildAnimals/assets/skeletalMesh` and paste the generated `bird.md5mesh` file.
   3. Goto `/modules/WildAnimals/assets/materials` and duplicate `deerSkin.mat` and rename it to `birdSkin.mat`. Change `"diffuse" : "bird"` to `"diffuse" : "bird"`.
