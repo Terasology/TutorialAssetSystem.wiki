@@ -48,13 +48,27 @@ Click on "MD5 Export". If this happened successfully and resulted in a .md5mesh 
 ## Add to Game
 Addition to the game is fairly straightforward once you have the two md5 files.
 
-**Run from source:** If you aren't running from source yet, follow the [Dev-Setup guide](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) to fork and run from source.
-**Get the WildAnimals module:** Open terminal/cmd and do a `./gradlew fetchModule WildAnimals`/`gradlew fetchModule WildAnimals` from the working directory. This would clone the WildAnimals repo in your /modules/ directory. Do a `./gradlew idea` to update your ipr file if you're using IntelliJ.
-**Duplcate deer files:** For this exaple let us assume you're trying to import a bird. 
+### Run from source
+If you aren't running from source yet, follow the [Dev-Setup guide](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) to fork and run from source.  
+### Get the WildAnimals module
+Open terminal/cmd and do a `./gradlew fetchModule WildAnimals`/`gradlew fetchModule WildAnimals` from the working directory. This would clone the WildAnimals repo in your /modules/ directory. Do a `./gradlew idea` to update your ipr file if you're using IntelliJ.  
+### Duplcate deer files
+For this example let us assume you're trying to import a bird.  
   1. Goto `/modules/WildAnimals/assets/animations` and paste the generated `bird.md5anim` file.
   2. Goto `/modules/WildAnimals/assets/skeletalMesh` and paste the generated `bird.md5mesh` file.
-  3. Goto `/modules/WildAnimals/assets/materials` and duplicate `deerSkin.mat` and rename it to `birdSkin.mat`. Change `"diffuse" : "bird"` to `"diffuse" : "bird"`.
-  4. Goto `/modules/WildAnimals/assets/prefabs` and duplicate 'deer.prefab' and rename it to 'bird.prefab'. Find replace `deer` with `bird` to create a file that looks like this- 
+  3. Goto `/modules/WildAnimals/assets/materials` and duplicate `deerSkin.mat` and rename it to `birdSkin.mat`. Change `"diffuse" : "bird"` to `"diffuse" : "bird"`, to get
+```
+{
+    "shader" : "engine:genericMeshMaterial",
+    "params" : {
+        "diffuse" : "bird",
+        "colorOffset" : [1.0, 1.0, 1.0],
+        "textured" : true
+    }
+}
+
+```
+  4. Goto `/modules/WildAnimals/assets/prefabs` and duplicate 'deer.prefab' and rename it to 'bird.prefab'. Find-Replace `deer` with `bird` to create a file that looks like this- 
 
 ```
 {
