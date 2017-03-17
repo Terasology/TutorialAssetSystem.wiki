@@ -127,7 +127,7 @@ For this example let us assume you're trying to import a bird.
 
 ## Run Game
 Once you're done with all of this, it's time to test the creatures in game. Run the game, create a new world, enable the WildAnimals module and start off.
-Open the console (`) and type in `spawnPrefab bird`. A bird should spawn right in front of you.
+Open the console (~) and type in `spawnPrefab bird`. A bird should spawn right in front of you.
 
 Maybe create your very own ecosystem: 
 
