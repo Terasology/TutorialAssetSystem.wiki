@@ -124,6 +124,7 @@ For this example let us assume you're trying to import a bird.
     }
 }
 ```
+  5. Goto `/modules/WildAnimals/assets/textures` and duplicate 'deer.png' and rename it to 'bird.png'. 
 
 ## Run Game
 Once you're done with all of this, it's time to test the creatures in game. Run the game, create a new world, enable the WildAnimals module and start off.
