@@ -1,6 +1,10 @@
 ## Setup
 1. Refer to [this](https://github.com/Terasology/TutorialAssetSystem/wiki/Installing-Blender-Add-on) guide on how to install the Blender Add-on.
-2. The directory can be selected using the ![directory](https://user-images.githubusercontent.com/14962635/29182627-3c00d802-7e1d-11e7-94c7-e5a0f8590a96.JPG) button.  
+2. The directory can be selected using the ![directory](https://user-images.githubusercontent.com/14962635/29182627-3c00d802-7e1d-11e7-94c7-e5a0f8590a96.JPG) button. This directory can be the asset directory of the game where the files can be exported directly. An existing module directory can be selected and the files are exported there.
+3. The directory can also be selected using the ![module](https://user-images.githubusercontent.com/14962635/29183776-8883c1c2-7e21-11e7-8c9b-4f43fdc7f630.jpg) button to export the module. Further details are provided below.  
+4. As an example the [skeleton model](https://github.com/MetaTerasology/GooeysQuests/tree/master/skeleton) can be used to follow along for this tutorial. It contains model, texture and animations for the skeleton.  
+
+> The directory path can be saved by navigating to File->User Preferences->Save User Settings.  
 
 ## Exporting Model  
 
@@ -43,6 +47,7 @@ The texture is exported inside a folder called **textures** in the directory tha
 ## Exporting Module inside a folder
 
 The entire module can be exported using the ![module](https://user-images.githubusercontent.com/14962635/29183776-8883c1c2-7e21-11e7-8c9b-4f43fdc7f630.jpg) button in the Panel.  
+After the export the default directory path becomes the one where the module was exported. This facilitates in exporting modified content for the same module.
 
 ![moduleexport](https://user-images.githubusercontent.com/14962635/29184031-77c2e934-7e22-11e7-993c-c7915f330bc1.JPG)
 
