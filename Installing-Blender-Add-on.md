@@ -5,8 +5,8 @@
 4. The add-on will appear in the list. It can be enabled by searching for "**md5**" in the search field and then enabling it. Click on "**Save User Settings**" at the bottom to enable the script every time blender starts.
 ![user_preferences_2](https://user-images.githubusercontent.com/14962635/29176725-4d6278fc-7e0a-11e7-88ce-eefdf3b71735.JPG)
 5. Go the default layout of blender or select the **Properties Window** in one of the editor that you have open. On scrolling down you will be able to see a new Panel in the properties window which can be used to export Mesh, Animations, Prefab, Texture and Material data.
-![blender_ui](https://user-images.githubusercontent.com/14962635/29180164-8bef37d6-7e14-11e7-90a8-cfe732e02713.JPG)
+![blender_ui](https://user-images.githubusercontent.com/14962635/29180357-375d9a40-7e15-11e7-9802-19d129ae3504.JPG)
 6. Navigate to File->Export->Export zip for Terasology. This can be used to export a ready to use module in Terasology.
-![zip_export](https://user-images.githubusercontent.com/14962635/29180238-d136d0c4-7e14-11e7-8b1e-601bddbd7229.png)
+![zip_export](https://user-images.githubusercontent.com/14962635/29180399-5901cb44-7e15-11e7-8c21-77a6ff93d729.png)
 
 Follow the next Tutorial for a more detailed description of each of the components of the exporter.
