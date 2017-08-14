@@ -1,6 +1,6 @@
 ## Setup
 1. Refer to [this](https://github.com/Terasology/TutorialAssetSystem/wiki/Installing-Blender-Add-on) guide on how to install the Blender Add-on.
-2. The directory can be selected using the ![directory](https://user-images.githubusercontent.com/14962635/29182627-3c00d802-7e1d-11e7-94c7-e5a0f8590a96.JPG) button. **This directory can be the asset directory of the game where the files can be exported directly. An existing module directory can be selected and the files are exported there.**
+2. The directory can be selected using the ![directory](https://user-images.githubusercontent.com/14962635/29182627-3c00d802-7e1d-11e7-94c7-e5a0f8590a96.JPG) button. **This directory can be the asset directory of the game where the files can be exported directly. An existing module directory can be selected and the files are exported there.** Click [here](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) for a tutorial on how to setup Terasology development environment.
 3. The directory can also be selected using the ![module](https://user-images.githubusercontent.com/14962635/29183776-8883c1c2-7e21-11e7-8c9b-4f43fdc7f630.jpg) button to export the module. Further details are provided below.  
 4. As an example the [skeleton model](https://github.com/MetaTerasology/GooeysQuests/tree/master/skeleton) can be used to follow along for this tutorial. It contains model, texture and animations for the skeleton.  
 
@@ -155,4 +155,7 @@ After the export the default directory path becomes the one where the module was
 The file exported is a ready to use module file. It can be copied into the modules folder(or better created there) and can be activated in game.
 > The command **spawnPrefab modelName** can be used to spawn an entity.
 
-***Refer to this guide on how to use the exported model in game.***
+## Spawning the model in game
+The model can be spawned in game using the `spawnPrefab` command.
+1. Press the *`* in game to open up the console.
+2. Type `spawnPrefab ` followed by the file name of the model. For example if the the model name is "deer.blend" the command would be `spawnPrefab deer`. This will spawn a deer which the definitions from the prefab file. The prefab file can be edited as mentioned above for various customization.
