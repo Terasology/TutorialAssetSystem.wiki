@@ -154,3 +154,5 @@ After the export the default directory path becomes the one where the module was
 ![exportjar](https://user-images.githubusercontent.com/14962635/29184814-24e61bca-7e25-11e7-95d4-f7dca0331e41.jpg)
 The file exported is a ready to use module file. It can be copied into the modules folder(or better created there) and can be activated in game.
 > The command **spawnPrefab modelName** can be used to spawn an entity.
+
+***Refer to this guide on how to use the exported model in game.***
