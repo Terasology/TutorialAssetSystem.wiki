@@ -9,4 +9,4 @@
 6. Navigate to File->Export->Export zip for Terasology. This can be used to export a ready to use module in Terasology.
 ![zip_export](https://user-images.githubusercontent.com/14962635/29180399-5901cb44-7e15-11e7-8c21-77a6ff93d729.png)
 
-Follow the next Tutorial for a more detailed description of each of the components of the exporter.
+Follow the [next](https://github.com/Terasology/TutorialAssetSystem/wiki/Using-the-Blender-Add-on) Tutorial for a more detailed description of each of the components of the exporter.
