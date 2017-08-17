@@ -32,6 +32,13 @@ Create a tool to break the new block in a faster way.
 
 [[Add New Item|Add New Item]]
 
+## Blender Addon for Creatures
+* [Installing Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Installing-Blender-Add-on)  
+* [Preparing Model for Export](https://github.com/Terasology/TutorialAssetSystem/wiki/Preparing-Model-for-Export)  
+* [Using the Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Using-the-Blender-Add-on)  
+
+
+
 ## Make a block activateable and create your own block family
 Create a dice block which rotates on activation
 
