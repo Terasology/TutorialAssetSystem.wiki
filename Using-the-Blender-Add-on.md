@@ -7,6 +7,7 @@
 > The directory path can be saved by navigating to File->User Preferences->Save User Settings.  
 
 ## Exporting Model  
+> See [here](https://github.com/Terasology/TutorialAssetSystem/wiki/Preparing-Model-for-Export) for instructions on how to prepare the model before exporting.
 
 1. The model created in Blender can be exported for Terasology in .md5mesh format.
 2. The mesh will be exported in the directory specified in a folder called **skeletalMesh**.  
