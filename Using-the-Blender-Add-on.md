@@ -157,10 +157,12 @@ The file exported is a ready to use module file. It can be copied into the modul
 > The command **spawnPrefab modelName** can be used to spawn an entity.
 
 ## Spawning the model in game
-> The .jar file (module) must be present in the `modules` directory.
+> The .jar file (module) must be moved to the `modules` directory.
 
 [Here](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) is how to setup terasology.  
 
 The model can be spawned in game using the `spawnPrefab` command.
-1. Press *`* in game to open up the console.
-2. Type `spawnPrefab ` followed by the file name of the model. For example if the the model name is "deer.blend" the command would be `spawnPrefab deer`. This will spawn a deer which the definitions from the prefab file. The prefab file can be edited as mentioned above for various customization.
+1. Create a new game.
+2. Enable the newly created module in the module selection screen.
+3. Press *`* in game to open up the console.
+4. Type `spawnPrefab ` followed by the file name of the model. For example if the the model name is "deer.blend" the command would be `spawnPrefab deer`. This will spawn a deer which the definitions from the prefab file. The prefab file can be edited as mentioned above for various customization.
