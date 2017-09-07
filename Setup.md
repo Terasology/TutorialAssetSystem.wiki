@@ -3,6 +3,8 @@ Launch the following command on the Terasology project:
 ```
 gradlew createModuleTutorialAssetSystem
 ```
+(Note: the `gradlew createModule...` and similar tasks are deprecated and will be removed in the v2 engine release - new `groovyw module create [name]` and similar variants are available)
+
 This will create a new module ```TutorialAssetSystem``` in the ```Terasology/modules``` directory.
 For Eclipse now run
 ```
