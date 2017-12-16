@@ -6,7 +6,7 @@ Ok, we have a new block, let's add a tool to work with the block.
 Items are defined as prefabs and are commonly based on the ```engine:iconItem``` or a subtype of it.
 In terms of programming, this is like an extension. You may want to have a look at the engine prefabs ```iconItem.prefab``` and ```itemBase.prefab``` to see what is defined by default.
 
-The icon for a tool is defined at a [[Texture Atlas|Texture Atlas]].
+The icon for a tool is defined as a [[Texture Atlas|Texture Atlas]].
 For the additional damage, we need a special [[Damage Type|Damage Types]].
 
 
