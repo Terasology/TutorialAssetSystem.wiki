@@ -52,11 +52,11 @@ Addition to the game is fairly straightforward once you have the two md5 files.
 If you aren't running from source yet, follow the [Dev-Setup guide](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) to fork and run from source.  
 ### Get the WildAnimals module
 Open terminal/cmd and do a `./gradlew fetchModule WildAnimals`/`gradlew fetchModule WildAnimals` from the working directory. This would clone the WildAnimals repo in your /modules/ directory. Do a `./gradlew idea` to update your ipr file if you're using IntelliJ.  
-### Duplcate deer files
+### Duplicate deer files
 For this example let us assume you're trying to import a bird.  
   1. Goto `/modules/WildAnimals/assets/animations` and paste the generated `bird.md5anim` file.
   2. Goto `/modules/WildAnimals/assets/skeletalMesh` and paste the generated `bird.md5mesh` file.
-  3. Goto `/modules/WildAnimals/assets/materials` and duplicate `deerSkin.mat` and rename it to `birdSkin.mat`. Change `"diffuse" : "bird"` to `"diffuse" : "bird"`, to get
+  3. Goto `/modules/WildAnimals/assets/materials` and duplicate `deerSkin.mat` and rename it to `birdSkin.mat`. Change `"diffuse" : "deer"` to `"diffuse" : "bird"`, to get
 ```
 {
     "shader" : "engine:genericMeshMaterial",
