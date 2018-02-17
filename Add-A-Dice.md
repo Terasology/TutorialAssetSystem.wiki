@@ -79,7 +79,7 @@ In case you want some additional information about how to implement your own blo
     import org.terasology.entitySystem.Component;
 
     /**
-     * Marker component for a block which will be rotatedif activated
+     * Marker component for a block which will be rotated if activated
      */
     public class RotateBlockOnActivateComponent implements Component {
     
