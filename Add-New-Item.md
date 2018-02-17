@@ -30,7 +30,7 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
                 "theGlasses", "", "", ""
             ]
         }
-        }
+    }
 
     ```
     As you can see, we defined an atlas for a 32x32 texture, with a size of 16x16 for each icon and an overall dimension of 2x2 tiles. The first tile 
@@ -74,7 +74,7 @@ We need only one icon for our glasses. There are three spaces left on the atlas 
         "hardness": 42    
     }
     ```
-    _The `materialDamageMultiplier` refers to the `categories` values. Multiple entries can be added to both fields using a comma-separated list (image something like a chest which is a wooden item but may also be some kind of furnitue)._
+    _The `materialDamageMultiplier` refers to the `categories` values. Multiple entries can be added to both fields using a comma-separated list (image something like a chest which is a wooden item but may also be some kind of furniture)._
     - We used the physicalDamage from the engine as default, as it is the common one for tools.
     - The damage modifier refers to the material category from our block definition. Our glasses should do 21 times the damage of a pickaxe on our information block.
 
