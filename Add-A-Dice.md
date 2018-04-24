@@ -39,7 +39,7 @@ The first one will rotate a block but keeps top and bottom unchanged which is gr
 The second one allows the definition of 3 block instances via shapes, one for the floor, one for the walls (will be rotated to face each wall) and one for the ceiling. This is great for items like the torch but not what we want for our dice.  
 
     For this reason, the tutorial comes with the ```RotateableBlockFamily``` which can be defined by setting ```"rotation" : "all"``` in the ```.block```-file. If you are not interested how exactly the Family works, you can continue here.  
-In case you want some additional information about how to implement your own block family, you may read the full documentation of the [[RotateableBlockFamily|RotateableBlockFamily]].
+In case you want some additional information about how to implement your own block family, you may read the full documentation of the [RotateableBlockFamily](https://github.com/Terasology/TutorialAssetSystem/blob/master/src/main/java/org/terasology/tutorial/assetsystem/block/family/RotatableBlockFamily.java).
 
     Last but not least, we need a component on our block which will be a marker annotation for us, that the block is rotateable like a dice. We add a prefab (we will define it in the next step) to the block definition, using the ```entity``` section.  
     The final ```dice.block``` should look like this:
