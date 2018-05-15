@@ -8,7 +8,7 @@ The main difference:
 *deltas* -> Override or add single **values** in one prefab  
 *overrides* -> override the **entire** prefab
 
-#Example
+# Example
 
 Take the following component from **Module A** as example:
 ```java
@@ -35,7 +35,7 @@ public class ValuesComponent implements Component {
 
 If we instanciate an entity from this prefab, the `ValuesComponent` would have the values `a=aa, b=bb, c=cc, d=dd`.
 
-##Deltas
+## Deltas
 
 Deltas modify an existing prefab by keeping existing values. We can use deltas to **change values** or to **add components**.
 
@@ -63,7 +63,7 @@ The main difference to the overrides is, that `Module B/deltas/Module A/prefabs/
 ```
 would still contain the `ValueComponent` with the properties `a=aa, b=bb, c=cc, d=dd` from **Module A**
 
-##Override
+## Overrides
 Let's say **Module C** wants to remove the `ValueComponent` at all and replace the entire prefab with something else.
 
 Module b could define `Module C/overrides/Module A/prefabs/anyfolder/valueThing.prefab`
