@@ -31,6 +31,7 @@ Define a simple block and place it ingame.
 Create a tool to break the new block in a faster way.
 
 [[Add New Item|Add New Item]]
+[[Custom Block Shapes|Custom Block Shapes]]
 
 ## Blender Addon for Creatures
 * [Installing Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Installing-Blender-Add-on)  
