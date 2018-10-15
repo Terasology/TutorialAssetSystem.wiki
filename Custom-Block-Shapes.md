@@ -5,7 +5,8 @@ Terasology has a easy-to-edit shape format for blocks allowing anyone, with a sm
 ## Get set up: Installing the Terasology Block Shape Addon
 
 * Download Blender. Blender 2.60 was used when developing the addon, but as it has been updated for Blender 2.63, you need Blender 2.63 at least.
-* Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other shape exporter is used for exporting block shapes. 
+* Download the shape plugin from https://github.com/MovingBlocks/BlenderAddon/releases. There are two zips that can be downloaded one is for the md5 exporter and the other is for the block shape exporter. 
+* install the zip as a [[Installing Blender Add on|Installing Blender Add on]].
 * additional example shapes can be found [here](https://github.com/MovingBlocks/BlenderAddon/tree/master/examples/shapes)
 
 ## Fundamentals
@@ -52,7 +53,17 @@ The second pane, Terasology Mesh Properties, contains settings that apply to the
 
 Example properties screen (may be outdated):
 
-![Properties window](TerasologyProperties.png)
+![Properties window](images/blockShapeProperties.png)
+
+## Exporting block Shape
+
+Once the model is ready open File>Export>Terasology Block Shape(.shape).
+
+![Export Block Shape](images/exportBlockShape.png)
+
+## Previwing Shape
+
+TODO:add shape preview
 
 ## Related Links and Resources
 
