@@ -1,9 +1,8 @@
 Lets create a new module to get started. For your own experiments you can select a different name.
 Launch the following command on the Terasology project:
 ```
-gradlew createModuleTutorialAssetSystem
+groovyw module create TutorialAssetSystem
 ```
-(Note: the `gradlew createModule...` and similar tasks are deprecated and will be removed in the v2 engine release - new `groovyw module create [name]` and similar variants are available)
 
 This will create a new module ```TutorialAssetSystem``` in the ```Terasology/modules``` directory.
 For Eclipse now run
@@ -21,7 +20,7 @@ gradlew idea
 ```
 to generate the required project files for IntelliJ IDEA IDE.
 
-Now you can open the project directly from the project file generated Terasology.ipr or by opening the project from Idea IDE.
+Now you can open the project in IDEA normally, or if you have already had IntelliJ opened while executing the previous commands, just make sure it recognizes the module directory as subproject root.
 
 
 Creating a new module will also create a new git repository inside the module folder. Eclipse will not find the repository if you import the project as described above.
