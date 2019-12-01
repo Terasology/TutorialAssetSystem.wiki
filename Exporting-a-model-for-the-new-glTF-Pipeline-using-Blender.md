@@ -22,3 +22,5 @@ And then after choosing the folder you want to export the model to, you need to 
 
 
 ![](https://i.imgur.com/U436HNc.png)
+
+Remember that glTF as well as .blend don't store texture files, so those need to be included separate.The glTF file should go into the _skeletalMesh _folder and the texture into the _textures _folder
