@@ -23,6 +23,8 @@ And then after choosing the folder you want to export the model to, you need to 
 
 ![](https://i.imgur.com/U436HNc.png)
 
+You might want to validate the exported file using https://gltf-viewer.donmccurdy.com - that should help in case there are later issues with the model inside Terasology. If the viewer has a problem with it probably something needs fixing in Blender.
+
 Remember that glTF as well as .blend don't store texture files, so those need to be included separate. 
 The glTF file should go into the _skeletalMesh_ folder and the texture into the _textures_ folder
 
