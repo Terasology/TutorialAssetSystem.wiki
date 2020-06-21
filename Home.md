@@ -4,7 +4,7 @@ Prerequisites: You should have your workspace ready with Terasology in Eclipse o
 This tutorial will be written from an Eclipse perspective but should be easy to follow with IntelliJ though.
 
 Every step from the tutorial is reflected in the module hosted in this repository.
-You should be able to fetch the entire module via ```gradlew fetchModuleTutorialAssetSystem```.
+You should be able to fetch the entire module via `groovyw module get TutorialAssetSystem`. 
 It is not required to follow the tutorial but can be used to get a quick overview.
 
 There are some pages with short documentation for different topics.
