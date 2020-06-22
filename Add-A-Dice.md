@@ -90,7 +90,7 @@ In case you want some additional information about how to implement your own blo
     _You can check issue [#2153](https://github.com/MovingBlocks/Terasology/issues/2153) and if it should be fixed or any tutorial is linked there, please update this section with a link ;)_
 
 5. Everything is in place now. The dice knows it can be rotated and we have all rotated instances of the dice ready.
-    Last step is the definition of a ComponentSystem which rotates our block. It can be defined as following:
+    Last step is the definition of a ComponentSystem which rotates our block. It can be defined under `src/main/java/org/terasology/tutorial/assetsystem/systems/RotateBlockOnActivationSystem.java` as following:
     ```java
     package org.terasology.tutorial.assetsystem.systems;
     
