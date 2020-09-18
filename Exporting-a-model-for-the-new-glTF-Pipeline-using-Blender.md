@@ -40,3 +40,12 @@ In this case, `newDeer.gltf` contains not only the original skeletal mesh (`deer
 
 Observe that the `material` property remains the same - the changes are on `mesh` (pointing to the new file) and on the animation references (lines 6, 21,...,26), pointing to anchors within `newDeer`. Everything else remains the same.
 
+Note: GLTF is a work in progress so there are some conditional limitations.
+
+Conditions:
+
+- You can only use one material since each additional material adds another primitive.
+- For rigged entities, a root bone at the top of the hierarchy is required. 
+- Single mesh for each gltf file else the first mesh is loaded.
+
+
