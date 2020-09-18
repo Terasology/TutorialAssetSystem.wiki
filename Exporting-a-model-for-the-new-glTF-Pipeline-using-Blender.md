@@ -40,6 +40,8 @@ In this case, `newDeer.gltf` contains not only the original skeletal mesh (`deer
 
 Observe that the `material` property remains the same - the changes are on `mesh` (pointing to the new file) and on the animation references (lines 6, 21,...,26), pointing to anchors within `newDeer`. Everything else remains the same.
 
+The heightoffset is a vertical offset of the mesh. with a collider if the origin is at the bottom of the mesh the offset is half the negative height of the collider.  
+
 Note: GLTF is a work in progress so there are some conditional limitations.
 
 Conditions:
