@@ -38,6 +38,8 @@ Create a tool to break the new block in a faster way.
 * [Preparing Model for Export](https://github.com/Terasology/TutorialAssetSystem/wiki/Preparing-Model-for-Export)  
 * [Using the Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Using-the-Blender-Add-on)  
 
+## Common Blender issues
+* [Using the Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Common-Blender-issues)  
 
 
 ## Make a block activateable and create your own block family
