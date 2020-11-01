@@ -1,6 +1,6 @@
 ## Model walking in the wrong direction
 
-![](https://imgur.com/Ht0toWj.gif)
+[Example GIF](https://i.imgur.com/Ht0toWj.gif)
 
 Open the model in Blender, make sure you are in Object mode (bottom left corner) then press _Z -> Wireframe_ to see through the model, afterwards right click on any bone to select the armature.
 
