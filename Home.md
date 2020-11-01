@@ -38,6 +38,8 @@ Create a tool to break the new block in a faster way.
 * [Preparing Model for Export](https://github.com/Terasology/TutorialAssetSystem/wiki/Preparing-Model-for-Export)  
 * [Using the Blender Add on](https://github.com/Terasology/TutorialAssetSystem/wiki/Using-the-Blender-Add-on)  
 
+## Blender glTF
+* [Exporting a model for the new glTF Pipeline using Blender](https://github.com/Terasology/TutorialAssetSystem/wiki/Exporting-a-model-for-the-new-glTF-Pipeline-using-Blender)  
 * [Common Blender issues](https://github.com/Terasology/TutorialAssetSystem/wiki/Common-Blender-issues)  
 
 
