@@ -1,4 +1,4 @@
-这是一个简单的教程,关于如何使用Asset(资产)系统
+It's a simple tutorial about how to use the Asset system
 
 Prerequisites: You should have your workspace ready with Terasology in Eclipse or IntelliJ and be ready to launch gradle commands on the project. See the [Dev Setup](https://github.com/MovingBlocks/Terasology/wiki/Dev-Setup) for a full guide.
 This tutorial will be written from an Eclipse perspective but should be easy to follow with IntelliJ though.
