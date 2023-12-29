@@ -163,3 +163,8 @@
 是时候在游戏内放置骰子,并激活他像这样 ;)
 
 [[images/dice.gif]]
+
+
+
+___
+_Translated by [MeguminLYQ](https://github.com/MeguminLYQ)._
